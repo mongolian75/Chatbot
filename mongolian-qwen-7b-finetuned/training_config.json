@@ -1,0 +1,17 @@
+{
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "output_dir": "./mongolian-qwen-7b-finetuned",
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.05,
+  "num_epochs": 2,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 2,
+  "learning_rate": 0.0002,
+  "max_seq_length": 1024,
+  "max_samples": 5000,
+  "save_steps": 500,
+  "logging_steps": 50,
+  "warmup_ratio": 0.03,
+  "use_4bit": false
+}

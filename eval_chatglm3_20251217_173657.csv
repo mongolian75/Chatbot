@@ -1,0 +1,101 @@
+﻿Model,Question_ID,Question,Expected_Answer,Model_Answer,BLEU1_Char,BLEU1_Word,Response_Time_Sec
+ChatGLM3-6B,1,Монгол улсын нийслэл хот юу вэ?,Монгол улсын нийслэл хот Улаанбаатар хот юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,2,Дэлхийн хамгийн өндөр уул юу вэ?,Дэлхийн хамгийн өндөр уул бол Эверест уул юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,3,Нэг жилд хэдэн сар байдаг вэ?,Нэг жилд 12 сар байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,4,Ус ямар температурт буцалдаг вэ?,Ус 100 хэм Цельсд буцалдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,5,Хүний биед хэдэн яс байдаг вэ?,Насанд хүрсэн хүний биед 206 яс байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,6,Солонго хэдэн өнгөтэй вэ?,"Солонго 7 өнгөтэй: улаан, улбар шар, шар, ногоон, хөх, бэнз, ягаан.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,7,Дэлхий нарыг хэдэн өдөрт тойрдог вэ?,Дэлхий нарыг 365 өдөрт тойрдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,8,Хамгийн том амьтан юу вэ?,Хөх халим бол дэлхийн хамгийн том амьтан юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,9,Монгол үндэстний уламжлалт гэр юу вэ?,Монгол үндэстний уламжлалт гэр бол монгол гэр юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,10,Нар ямар одтой вэ?,Нар бол шар одой од юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,11,Хүний зүрх нэг минутад хэд цохилдог вэ?,Хүний зүрх нэг минутад дунджаар 60-100 удаа цохилдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,12,Дэлхий дээр хэдэн тив байдаг вэ?,Дэлхий дээр 7 тив байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,13,Монгол улс ямар тивд байрладаг вэ?,Монгол улс Ази тивд байрладаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,14,Усны химийн томьёо юу вэ?,Усны химийн томьёо H2O юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,15,Хамгийн хурдан амьтан юу вэ?,Гепард бол газар дээрх хамгийн хурдан амьтан юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,16,Пианод хэдэн товчлуур байдаг вэ?,Стандарт пианод 88 товчлуур байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,17,Нэг долоо хоногт хэдэн өдөр байдаг вэ?,Нэг долоо хоногт 7 өдөр байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,18,Хүний биеийн хэвийн температур хэд вэ?,Хүний биеийн хэвийн температур 36.6 хэм Цельс орчим байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,19,Монгол улс хэдэн аймагтай вэ?,Монгол улс 21 аймагтай.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,20,Далай хэдэн далай байдаг вэ?,Дэлхий дээр 5 далай байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,21,Хамгийн жижиг гараг юу вэ?,Манай нарны аймгийн хамгийн жижиг гараг бол Буд гараг юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,22,Зураг зурахад юу хэрэглэдэг вэ?,"Харандаа, будаг, бийр, зургийн цаас зэргийг хэрэглэдэг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,23,Нохой хэдэн хөлтэй вэ?,Нохой 4 хөлтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,24,Монголын үндэсний бөхийн барилдаан хэзээ болдог вэ?,Наадмын үеэр 7 сарын 11-13-нд болдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,25,Гурвалжны өнцгүүдийн нийлбэр хэд вэ?,Гурвалжны өнцгүүдийн нийлбэр 180 градус.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,26,Цусны бүлэг хэдэн төрөл байдаг вэ?,"Цусны бүлэг 4 төрөл байдаг: A, B, AB, O.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,27,Хамгийн урт гол юу вэ?,Нил мөрөн бол дэлхийн хамгийн урт гол юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,28,Жирэмсний хугацаа хэдэн сар вэ?,Жирэмсний хугацаа ойролцоогоор 9 сар байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,29,Аянга яагаад гардаг вэ?,Үүлэн дэх эерэг ба сөрөг цахилгаан цэнэг мөргөлдөхөд аянга гардаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,30,Монгол үсгийн цагаан толгойд хэдэн үсэг байдаг вэ?,Монгол кирилл цагаан толгойд 35 үсэг байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,31,Хамгийн хатуу эрдэнэсийн чулуу юу вэ?,Алмаз бол хамгийн хатуу эрдэнэсийн чулуу юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,32,Тэмээ хэдэн бөх байдаг вэ?,Монгол тэмээ 2 бөхтэй байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,33,Дэлхийн хүн ам ойролцоогоор хэд вэ?,Дэлхийн хүн ам 8 тэрбум орчим байна.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,34,Цай ямар ургамлаас хийдэг вэ?,Цай бол цайны модны навчнаас хийдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,35,Хүн хэдэн шүдтэй байдаг вэ?,Насанд хүрсэн хүн 32 шүдтэй байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,36,Монголын хамгийн урт гол юу вэ?,Монголын хамгийн урт гол бол Орхон гол юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,37,Наран ямар хийнээс бүрддэг вэ?,Нар ихэвчлэн устөрөгч болон гелийн хийнээс бүрддэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,38,Хөлбөмбөгийн багт хэдэн тоглогч байдаг вэ?,Хөлбөмбөгийн нэг багт 11 тоглогч байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,39,Модны амьсгал хэрхэн явагддаг вэ?,"Мод нүүрстөрөгчийн давхар исэл шингээж, хүчилтөрөгч ялгаруулдаг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,40,Хамгийн олон хүн амтай улс юу вэ?,Энэтхэг бол дэлхийн хамгийн олон хүн амтай улс юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,41,Сүү ямар өнгөтэй вэ?,Сүү цагаан өнгөтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,42,Шувуу хэрхэн нисдэг вэ?,"Шувуу далавчаа дэлгэж, агаарын урсгалыг ашиглан нисдэг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,43,Хүний тархи хэдэн хувийн уснаас бүрддэг вэ?,Хүний тархины 75 орчим хувь нь уснаас бүрддэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,44,Олимпийн тэмдэгт хэдэн цагариг байдаг вэ?,Олимпийн тэмдэгт 5 цагариг байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,45,Морь хэдэн шүдтэй байдаг вэ?,Насанд хүрсэн морь 40 шүдтэй байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,46,Шахмат тоглоомд хэдэн дүрс байдаг вэ?,"Шахматын нэг тал 16 дүрстэй, нийт 32 дүрс байдаг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,47,Бамбай загас хэдэн жил амьдардаг вэ?,Бамбай загас 200 гаруй жил амьдарч чадна.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,48,Нарны аймагт хэдэн гараг байдаг вэ?,Нарны аймагт 8 гараг байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,49,Хамгийн хүнд метал юу вэ?,Осмий бол хамгийн хүнд метал юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,50,Зүрх хаана байрладаг вэ?,"Зүрх цээжний хөндийд, зүүн талд байрладаг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,51,Монгол улс хэдэн онд тусгаар тогтносон бэ?,Монгол улс 1911 онд тусгаар тогтносон.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,52,Хоёр тоонуудыг нэмэхэд гарах үр дүнг юу гэж нэрлэдэг вэ?,Нийлбэр гэж нэрлэдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,53,Хамгийн том шувуу юу вэ?,Тэмээн шувуу бол дэлхийн хамгийн том шувуу юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,54,Агаар ихэвчлэн ямар хийнээс бүрддэг вэ?,Агаар ихэвчлэн азот (78%) ба хүчилтөрөгч (21%)-ээс бүрддэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,55,Монголын мөнгөн тэмдэгт юу вэ?,Монголын мөнгөн тэмдэгт төгрөг юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,56,Загас хэрхэн амьсгалдаг вэ?,Загас хавсраараа усан дахь хүчилтөрөгчийг шүүж амьсгалдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,57,Дэлхий дээр хэдэн улс байдаг вэ?,Дэлхий дээр 195 орчим улс байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,58,Хамгийн хүйтэн тив юу вэ?,Антарктид бол дэлхийн хамгийн хүйтэн тив юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,59,Аав ээжийн аавыг юу гэж нэрлэдэг вэ?,Өвөө гэж нэрлэдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,60,Нэг километр хэдэн метр вэ?,Нэг километр 1000 метр.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,61,Шоргоолж хэдэн хөлтэй вэ?,Шоргоолж 6 хөлтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,62,Арьс ямар эрхтэн вэ?,Арьс бол хүний биеийн хамгийн том эрхтэн юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,63,Хамгийн жижиг тив юу вэ?,Австрали бол хамгийн жижиг тив юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,64,Уушги ямар үүрэгтэй вэ?,"Уушги амьсгалын үүрэгтэй, хүчилтөрөгч авч нүүрстөрөгч ялгаруулдаг.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,65,Нэг цагт хэдэн минут байдаг вэ?,Нэг цагт 60 минут байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,66,Зөгий хаана амьдардаг вэ?,Зөгий зөгийн үүрэнд амьдардаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,67,Хамгийн хурдан шувуу юу вэ?,Шонхор шувуу бол хамгийн хурдан шувуу юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,68,Таван хошуу мал гэж юу вэ?,"Адуу, үхэр, хонь, ямаа, тэмээ гэсэн таван төрлийн мал.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,69,Далай тэнгис ямар өнгөтэй харагддаг вэ?,Далай тэнгис ихэвчлэн хөх өнгөтэй харагддаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,70,Монголын хамгийн том нуур юу вэ?,Хөвсгөл нуур бол Монголын хамгийн том цэнгэг усны нуур юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,71,Нүд ямар үүрэгтэй вэ?,Нүд харах үүрэгтэй мэдрэхүйн эрхтэн юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,72,Гүрвэл хэдэн хөлтэй вэ?,Гүрвэл 4 хөлтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,73,Хүний бие хэдэн хувийн уснаас бүрддэг вэ?,Хүний биеийн 60 орчим хувь нь уснаас бүрддэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,74,Эйфелийн цамхаг хаана байдаг вэ?,Эйфелийн цамхаг Францын Парис хотод байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,75,Дөрвөлжингийн талбайг хэрхэн олдог вэ?,Талын уртыг өөр дээр нь үржүүлж олдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,76,Төмрийн химийн тэмдэг юу вэ?,Төмрийн химийн тэмдэг Fe юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,77,Хамгийн том цөл юу вэ?,Сахарын цөл бол дэлхийн хамгийн том халуун цөл юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,78,Хүний чихний үүрэг юу вэ?,Чих сонсох болон тэнцвэр барих үүрэгтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,79,Нэг өдөр хэдэн цаг вэ?,Нэг өдөр 24 цаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,80,Аалз хэдэн хөлтэй вэ?,Аалз 8 хөлтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,81,Хамгийн олон хүн ярьдаг хэл юу вэ?,Хятад хэл бол хамгийн олон хүн ярьдаг хэл юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,82,Сарны гадаргуу яагаад нүх бүхий харагддаг вэ?,Солир мөргөлдсөнөөс үүссэн кратер нүхнүүд байдаг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,83,Биеийн хамгийн хатуу хэсэг юу вэ?,Шүдний цайвар бол хүний биеийн хамгийн хатуу хэсэг юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,84,Монголын үндэсний хөгжмийн зэмсэг юу вэ?,Морин хуур бол Монголын үндэсний хөгжмийн зэмсэг юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,85,Эрчим хүчний нэгж юу вэ?,Жоуль бол эрчим хүчний нэгж юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,86,Хамгийн хөнгөн хий юу вэ?,Устөрөгч бол хамгийн хөнгөн хий юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,87,Наадмын гурван тоглоом юу юу вэ?,"Бөх, морь уралдаан, сур харваа.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,88,Дэлхий нэг өдөрт өөрийн тэнхлэгээ хэд тойрдог вэ?,Дэлхий нэг өдөрт өөрийн тэнхлэгээ нэг удаа бүтэн тойрдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,89,Ургамлын хоол тэжээл хаанаас ирдэг вэ?,Ургамал нарны гэрлээр фотосинтез хийж хоол тэжээлээ үйлдвэрлэдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,90,Хамгийн том загас юу вэ?,Загасан аврага бол дэлхийн хамгийн том загас юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,91,Хамгийн ойрын од юу вэ?,Нарнаас бусад хамгийн ойрын од бол Проксима Центавра юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,92,Хоёр тоог хуваахад гарах үр дүнг юу гэж нэрлэдэг вэ?,Ноогдвор гэж нэрлэдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,93,Заан хэдэн жил жирэмслэдэг вэ?,Заан 22 сар буюу бараг 2 жил жирэмслэдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,94,Монголын төрийн далбааны өнгө юу вэ?,"Улаан, хөх, улаан гурван босоо зураастай.",[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,95,Хоол боловсруулах эрхтний тогтолцоо хаанаас эхэлдэг вэ?,Амнаас эхэлдэг.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,96,Эрүүл хүн хоногт хэдэн цаг унтах хэрэгтэй вэ?,Насанд хүрсэн хүн хоногт 7-9 цаг унтах хэрэгтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,97,Алт ямар өнгөтэй вэ?,Алт шар өнгөтэй.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,98,Бөмбөрцгийн эзлэхүүнийг олох томьёо юу вэ?,V = 4/3 × π × r³ гэсэн томьёогоор олдог.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,99,Хамгийн том эрхтэн юу вэ?,Арьс бол хүний биеийн хамгийн том эрхтэн юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0
+ChatGLM3-6B,100,Цагаан сар гэж юу вэ?,Цагаан сар бол Монголчуудын шинэ жилийн баяр юм.,[ERROR: 'ChatGLMConfig' object has no attribute 'num_hidde],0,0,0

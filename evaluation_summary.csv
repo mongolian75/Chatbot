@@ -1,0 +1,2 @@
+Model,BLEU-1 (Char),BLEU-2 (Char),BLEU-4 (Char),BLEU-1 (Word),BLEU-2 (Word),BLEU-4 (Word),Avg Time (s),Errors
+Qwen-3B,0.1821,0.1398,0.071,0.0222,0.0092,0.0037,11.59,0

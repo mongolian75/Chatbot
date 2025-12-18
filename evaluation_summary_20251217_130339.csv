@@ -1,0 +1,4 @@
+﻿Model,Base_Model,Total_Questions,Valid_Answers,Errors,Avg_BLEU1_Char,Avg_BLEU2_Char,Avg_BLEU4_Char,Avg_BLEU1_Word,Avg_BLEU2_Word,Avg_BLEU4_Word,Avg_Response_Time,Avg_Answer_Length
+Qwen-3B,Qwen/Qwen2.5-3B-Instruct,100,100,0,0.1181,0.0968,0.0541,0.0207,0.0086,0.0032,17.64,315.0
+Qwen-7B,Qwen/Qwen2.5-7B-Instruct,100,100,0,0.1206,0.0986,0.0552,0.0253,0.0136,0.0057,14.11,309.0
+Mistral-7B,mistralai/Mistral-7B-Instruct-v0.2,100,100,0,0.1256,0.0997,0.0507,0.02,0.0098,0.0038,15.93,293.0
